@@ -12,4 +12,4 @@ To prevent signal loading and high-frequency attenuation, the MCP601 converts th
 
 ### SGTL5000XNBA3
 
-The SGTL5000 Audio Codec receives the low-impedance signal from the buffer circuit at a 1.65V bias. It exchanges audio samples with the STM32 via I2S, which supplies the codec appropriate audio clocks and codec configuration over I2C.
+The SGTL5000 Audio Codec receives the low-impedance signal from the buffer circuit at a 1.65V bias. It exchanges audio samples with the STM32 via I2S, which supplies the codec appropriate audio clocks and codec configuration over I2C. The codec also has an integrated headphone amplifier capable of delivering up to 62.5mW into 16Ω loads. HP_VGND must be isolated from system GND.
